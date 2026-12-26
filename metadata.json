@@ -1,0 +1,6 @@
+{
+  "name": "掩码工坊 · 智能数据脱敏与双向还原工具",
+  "description": "面向企业与专业场景的本地化数据脱敏工作台，内置多行业脱敏模式、自定义正则表达式、固定代词+数字双向映射表与大模型安全还原能力。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
